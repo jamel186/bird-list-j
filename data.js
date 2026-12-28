@@ -18,6 +18,76 @@
 
 const BIRDS = [
   {
+    commonName: "Wood Stork",
+    scientificName: "Anas rubripes",
+    dateFirstSeen: "2026-12-24",
+    location: "Wakodahatchee Wetlands, FL, USA",
+    habitat: ["marsh"],
+    notes: "Uncommon, but can be seen at Huntley & Meadowlark, especially in the fall",
+    photos: [{ file: "blackDuck.JPG", caption: "In Holly Tree, backyard" }],
+    videoUrl: ""
+  },
+  {
+    commonName: "Common Gallinule",
+    scientificName: "Anas rubripes",
+    dateFirstSeen: "2026-12-24",
+    location: "Wakodahatchee Wetlands, FL, USA",
+    habitat: ["marsh"],
+    notes: "Uncommon, but can be seen at Huntley & Meadowlark, especially in the fall",
+    photos: [{ file: "blackDuck.JPG", caption: "In Holly Tree, backyard" }],
+    videoUrl: ""
+  },
+  {
+    commonName: "Gray-headed Swamphen",
+    scientificName: "Anas rubripes",
+    dateFirstSeen: "2026-12-24",
+    location: "Wakodahatchee Wetlands, FL, USA",
+    habitat: ["marsh"],
+    notes: "Uncommon, but can be seen at Huntley & Meadowlark, especially in the fall",
+    photos: [{ file: "blackDuck.JPG", caption: "In Holly Tree, backyard" }],
+    videoUrl: ""
+  },
+  {
+    commonName: "Glossy Ibis",
+    scientificName: "Anas rubripes",
+    dateFirstSeen: "2026-12-24",
+    location: "Wakodahatchee Wetlands, FL, USA",
+    habitat: ["marsh"],
+    notes: "Uncommon, but can be seen at Huntley & Meadowlark, especially in the fall",
+    photos: [{ file: "blackDuck.JPG", caption: "In Holly Tree, backyard" }],
+    videoUrl: ""
+  },
+  {
+    commonName: "Black-bellied Whistling Duck",
+    scientificName: "Anas rubripes",
+    dateFirstSeen: "2026-12-24",
+    location: "Wakodahatchee Wetlands, FL, USA",
+    habitat: ["marsh"],
+    notes: "Uncommon, but can be seen at Huntley & Meadowlark, especially in the fall",
+    photos: [{ file: "blackDuck.JPG", caption: "In Holly Tree, backyard" }],
+    videoUrl: ""
+  },
+  {
+    commonName: "White-winged Dove",
+    scientificName: "Anas rubripes",
+    dateFirstSeen: "2026-12-24",
+    location: "Wakodahatchee Wetlands, FL, USA",
+    habitat: ["Open field", "Urban"],
+    notes: "Uncommon, but can be seen at Huntley & Meadowlark, especially in the fall",
+    photos: [{ file: "blackDuck.JPG", caption: "In Holly Tree, backyard" }],
+    videoUrl: ""
+  },
+  {
+    commonName: "Mottled Duck",
+    scientificName: "Anas rubripes",
+    dateFirstSeen: "2026-12-24",
+    location: "S US Hwy 441 near Loxahatchee, FL, USA",
+    habitat: ["marsh", "river"],
+    notes: "Uncommon, but can be seen at Huntley & Meadowlark, especially in the fall",
+    photos: [{ file: "blackDuck.JPG", caption: "In Holly Tree, backyard" }],
+    videoUrl: ""
+  },
+  {
     commonName: "American Black Duck",
     scientificName: "Anas rubripes",
     dateFirstSeen: "2020-11-22",
