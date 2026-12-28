@@ -44,20 +44,6 @@ const LOCATIONS = [
     iconicSpecies: ["Eastern Warbling Vireo", "Barred Owl", "Northern Rough-winged Swallow"]
   },
   {
-    name: "Backyard",
-    region: "VA, USA",
-    photos: [],
-    description: "Where it all started. Average suburban backyard that has all of the common species. Interestingly, there are many Catbirds and Cedar Waxwings in my neighborhood. Sometimes, in the winter, a Cooper's Hawk can be seen on snowy days.",
-    iconicSpecies: ["American Robin", "Northern Cardinal"]
-  },
-  {
-    name: "Anacostia Park",
-    region: "DC, USA",
-    photos: [{ file:"anacostia.jpg", caption:"The meadow filled with thistles and other flowers; where I saw my first Goldfinch" }],
-    description: "Have only visited once. Don't remember much; all I remember is a trail by the river that had thistles and many Goldfinches.",
-    iconicSpecies: ["American Goldfinch"]
-  },
-  {
     name: "Meadowlark Botanical Gardens",
     region: "Vienna, VA, USA",
     photos: [{ file:"meadowlarkMeadows.jpg", caption:"The meadows that have many sparrows and finches in the winter. Filled with goldenrod, senna, and bonoset" },
@@ -83,20 +69,6 @@ const LOCATIONS = [
     iconicSpecies: ["Ruddy Duck", "Yellow-throated Warbler"]
   },
   {
-    name: "Pohick Bay Regional Park",
-    region: "Lorton, VA, USA",
-    photos: [{ file:"", caption:"" }],
-    description: "Another forest park on Mason Neck. More hilly than Mason Neck State Park, offers views of Gunston Cove, which, similar to Belmont Bay, has many diving ducks during the winter. The boat launch is a good place to see these ducks.",
-    iconicSpecies: ["Lesser Scaup", "Winter Wren"]
-  },
-  {
-    name: "Theodore Roosevelt Island",
-    region: "DC, USA",
-    photos: [{ file:"", caption:"" }],
-    description: "Where it all started. The first park I visited for birdwatching purposes. A small, forested island in the Potomac River right next to Rosslyn and Georgetown. Has a Bald Cypress swamp, the northernmost Bald Cypress swamp in the world. Primarily riparian woodland habitat, around the statue of Theodore Roosevelt is a great place to find birds during migration season. The drained pools have many thrushes in them.",
-    iconicSpecies: ["Prothonotary Warbler", "Wood Duck"]
-  },
-  {
     name: "Great Falls Tavern",
     region: "Potomac, MD, USA",
     photos: [{ file:"", caption:"" }],
@@ -111,55 +83,6 @@ const LOCATIONS = [
     iconicSpecies: ["Pine Warbler"]
   },
   {
-    name: "Sandy Point State Park",
-    region: "Annapolis, MD, USA",
-    photos: [{ file:"", caption:"" }],
-    description: "A nice beach park along the Chesapeake Bay in Annapolis. Has a large stand phragmite marsh as well. I went in the dead of winter, where I saw my first American Pipits. Quite good during migration season, as it is right along the water.",
-    iconicSpecies: ["American Pipit"]
-  },
-  {
-    name: "Quiet Waters Park",
-    region: "Annapolis, MD, USA",
-    photos: [{ file:"", caption:"" }],
-    description: "After visiting Sandy Point, went here because I wasn't satisfied with just the American Pipits. The park is a small forest with rolling hills and views of the Chesapeake. Where I saw my first Horned Grebe.",
-    iconicSpecies: ["Horned Grebe"]
-  },
-  {
-    name: "Kennilworth Aquatic Gardens",
-    region: "DC, USA",
-    photos: [{ file:"", caption:"" }],
-    description: "Adjacent to the National Arboretum. A collection of small ponds with many marsh plants like lotus growing in them. Has many wading birds and apparently many shorebirds during migration season. Also has a boardwalk that leads to a muddy edge of the Anacostia River, where I saw my first Common Mergansers.",
-    iconicSpecies: ["Common Merganser"]
-  },
-  {
-    name: "Fort CF Smith Park",
-    region: "Arlington, VA, USA",
-    photos: [{ file:"", caption:"" }],
-    description: "When I went, there was a breeding pair of Great Horned Owls. This was many years ago now, so I'm not sure if they are still there. A small wooded park with a wildflower meadow and forest with tall trees. Supposedly quite good during migration season, as there is a small stream for warblers to bathe in.",
-    iconicSpecies: ["Great Horned Owl"]
-  },
-  {
-    name: "Central Library",
-    region: "Arlington, VA, USA",
-    photos: [{ file:"", caption:"" }],
-    description: "A large library that I used to frequent. Has a small native plant garden out front which was where I saw my first hummingbird.",
-    iconicSpecies: ["Ruby-throated Hummingbird", "American Goldfinch"]
-  },
-  {
-    name: "National Arboretum",
-    region: "DC, USA",
-    photos: [{ file:"", caption:"" }],
-    description: "Adjacent to Kennilworth in eastern Washington DC. A great park because of the variety. There are tracts of forest, orchard like plantations of decorative trees, meadows, lakes, and flowers. This varied habitat makes for a great stopover site during migration season. The vast fields were where I saw my first Field Sparrow. The pool in front of the columns have breeding American Toads.",
-    iconicSpecies: ["Brown Thrasher"]
-  },
-  {
-    name: "Glencarlyn Park",
-    region: "Arlington, VA, USA",
-    photos: [{ file:"", caption:"" }],
-    description: "Where it all started.",
-    iconicSpecies: ["Wood Thrush", "Brown-headed Cowbird"]
-  },
-  {
     name: "Neighborhood",
     region: "Seoul, South Korea",
     photos: [{ file:"", caption:"" }],
@@ -167,46 +90,11 @@ const LOCATIONS = [
     iconicSpecies: ["Oriental Magpie", "Brown-eared Bulbul", "Large-billed Crow"]
   },
   {
-    name: "Waryong Park",
-    region: "Seoul, South Korea",
-    photos: [{ file:"", caption:"" }],
-    description: "Where it all started.",
-    iconicSpecies: ["Azure-winged Magpie", "Asian Tit", "Oriental Turtle-Dove"]
-  },
-  {
-    name: "Cheonggyecheon",
-    region: "Seoul, South Korea",
-    photos: [{ file:"", caption:"" }],
-    description: "Where it all started.",
-    iconicSpecies: ["Gray Heron", "Little Egret"]
-  },
-  {
     name: "Bomun Lake",
     region: "Gyeongju, Gyeongsangbuk-do, South Korea",
     photos: [{ file:"", caption:"" }],
     description: "Where it all started.",
     iconicSpecies: ["Eastern Spot-bellied Duck", "Great Cormorant"]
-  },
-  {
-    name: "Pohang Coast",
-    region: "Pohang, Gyeongsangbuk-do, South Korea",
-    photos: [{ file:"", caption:"" }],
-    description: "Where it all started.",
-    iconicSpecies: ["Black-tailed Gull"]
-  },
-  {
-    name: "Seoul Forest",
-    region: "Seoul, South Korea",
-    photos: [{ file:"", caption:"" }],
-    description: "Where it all started.",
-    iconicSpecies: ["Little Heron", "Great Egret"]
-  },
-  {
-    name: "Bukhansan National Park",
-    region: "Seoul, South Korea",
-    photos: [{ file:"", caption:"" }],
-    description: "Where it all started.",
-    iconicSpecies: ["Great Spotted Woodpecker"]
   },
   {
     name: "Namsan Outdoor Botanical Garden",
@@ -230,32 +118,11 @@ const LOCATIONS = [
     iconicSpecies: ["Acadian Flycatcher", "Hooded Warbler", "Kentucky Warbler"]
   },
   {
-    name: "Twin Lakes Preserve",
-    region: "Wantagh, NY, USA",
-    photos: [{ file:"", caption:"" }],
-    description: "Where it all started.",
-    iconicSpecies: ["Mute Swan", "American Wigeon"]
-  },
-  {
     name: "Jamaica Bay NWR",
     region: "Broad Channel, NY, USA",
     photos: [{ file:"", caption:"" }],
-    description: "Where it all started.",
+    description: "huge flocks of geese.",
     iconicSpecies: ["Snow Goose", "Brant"]
-  },
-  {
-    name: "Central Park",
-    region: "Manhattan, NY, USA",
-    photos: [{ file:"", caption:"" }],
-    description: "Where it all started.",
-    iconicSpecies: ["Great Black-backed Gull", "Ring-billed Gull"]
-  },
-  {
-    name: "Mason Neck Great Marsh Trail",
-    region: "Lorton, VA, USA",
-    photos: [{ file:"", caption:"" }],
-    description: "Where it all started.",
-    iconicSpecies: ["Tundra Swan"]
   },
   {
     name: "Lettuce Lake Park",
@@ -268,7 +135,7 @@ const LOCATIONS = [
     name: "Grand Hyatt Tampa Bay",
     region: "Tampa, FL, USA",
     photos: [{ file:"", caption:"" }],
-    description: "Where it all started.",
+    description: "surprisingly good with the mudflats.",
     iconicSpecies: ["Boat-tailed Grackle", "Least Tern"]
   },
   {
@@ -284,13 +151,6 @@ const LOCATIONS = [
     photos: [{ file:"", caption:"" }],
     description: "Where it all started.",
     iconicSpecies: ["American Oystercatcher", "Common Ground Dove"]
-  },
-  {
-    name: "Tampa International Airport",
-    region: "Tampa, FL, USA",
-    photos: [{ file:"", caption:"" }],
-    description: "Where it all started.",
-    iconicSpecies: ["Western Cattle Egret"]
   },
   {
     name: "Occoquan Bay NWR",
@@ -326,13 +186,6 @@ const LOCATIONS = [
     photos: [{ file:"", caption:"" }],
     description: "Where it all started.",
     iconicSpecies: ["Oriental Reed Warbler", "Great Egret"]
-  },
-  {
-    name: "Pension",
-    region: "Seogwipo, Jeju-do, South Korea",
-    photos: [{ file:"", caption:"" }],
-    description: "Where it all started.",
-    iconicSpecies: ["Blue Rock Thrush"]
   },
   {
     name: "Gotjawal Provincial Park",
@@ -387,7 +240,7 @@ const LOCATIONS = [
     name: "Shohei Bridge",
     region: "Tokyo, Japan",
     photos: [{ file:"", caption:"" }],
-    description: "Where it all started.",
+    description: "had to include japan.",
     iconicSpecies: ["Oriental Greenfinch"]
   },
   {
@@ -426,13 +279,6 @@ const LOCATIONS = [
     iconicSpecies: ["Hooded Merganser", "Prothonotary Warbler", "Yellow-throated Vireo"]
   },
   {
-    name: "Old North Bridge",
-    region: "Concord, MA, USA",
-    photos: [{ file:"", caption:"" }],
-    description: "Where it all started.",
-    iconicSpecies: ["Northern Harrier"]
-  },
-  {
     name: "Manassas Battlefield Brawner Farm",
     region: "Lorton, VA, USA",
     photos: [{ file:"", caption:"" }],
@@ -454,13 +300,6 @@ const LOCATIONS = [
     iconicSpecies: ["Northern Parula", "Black-throated Blue Warbler"]
   },
   {
-    name: "Green Spring Gardens",
-    region: "Alexandria, VA, USA",
-    photos: [{ file:"", caption:"" }],
-    description: "One of my most-visited spots and where several early lifers came from.",
-    iconicSpecies: ["Mississippi Kite", "Ruby-throated Hummingbird"]
-  },
-  {
     name: "Mason District Park",
     region: "Annandale, VA, USA",
     photos: [{ file:"", caption:"" }],
@@ -468,10 +307,31 @@ const LOCATIONS = [
     iconicSpecies: ["Red-breasted Nuthatch", "Pileated Woodpecker"]
   },
   {
-    name: "Great Falls Park",
-    region: "Great Falls, VA, USA",
+    name: "Wakodahatchee Wetlands",
+    region: "Delray Beach, FL, USA",
     photos: [{ file:"", caption:"" }],
-    description: "Where it all started.",
-    iconicSpecies: ["Red-flanked Bluetail", "Ring-necked Duck"]
+    description: "like a zoo.",
+    iconicSpecies: ["Wood Stork", "Anhinga"]
+  },
+  {
+    name: "Crandon Park",
+    region: "Key Biscane, FL, USA",
+    photos: [{ file:"", caption:"" }],
+    description: "great beach.",
+    iconicSpecies: ["Lesser Black-backed Gull", "Royal Tern"]
+  },
+  {
+    name: "Dolphin Mall",
+    region: "Miami, FL, USA",
+    photos: [{ file:"", caption:"" }],
+    description: "the ponds have a lot of birds.",
+    iconicSpecies: ["Common Gallinule", "Red Junglefowl"]
+  },
+  {
+    name: "Brian Piccolo Park",
+    region: "Hollywood, FL, USA",
+    photos: [{ file:"", caption:"" }],
+    description: "loved the vibe.",
+    iconicSpecies: ["Burrowing Owl", "Loggerhead Shrike"]
   },
 ];
