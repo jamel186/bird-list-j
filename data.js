@@ -138,6 +138,66 @@ const BIRDS = [
     videoUrl: ""
   },
   {
+    commonName: "Indian Peafowl",
+    scientificName: "Anas rubripes",
+    dateFirstSeen: "2026-12-26",
+    location: "Crandon Park, FL, USA",
+    habitat: ["urban"],
+    notes: "Uncommon, but can be seen at Huntley & Meadowlark, especially in the fall",
+    photos: [{ file: "blackDuck.JPG", caption: "In Holly Tree, backyard" }],
+    videoUrl: ""
+  },
+  {
+    commonName: "Lesser Black-backed Gull",
+    scientificName: "Anas rubripes",
+    dateFirstSeen: "2026-12-26",
+    location: "Crandon Park, FL, USA",
+    habitat: ["beach", "coast"],
+    notes: "Uncommon, but can be seen at Huntley & Meadowlark, especially in the fall",
+    photos: [{ file: "blackDuck.JPG", caption: "In Holly Tree, backyard" }],
+    videoUrl: ""
+  },
+  {
+    commonName: "Bonaparte's Gull",
+    scientificName: "Anas rubripes",
+    dateFirstSeen: "2026-12-26",
+    location: "Crandon Park, FL, USA",
+    habitat: ["beach", "coast", "river"],
+    notes: "Uncommon, but can be seen at Huntley & Meadowlark, especially in the fall",
+    photos: [{ file: "blackDuck.JPG", caption: "In Holly Tree, backyard" }],
+    videoUrl: ""
+  },
+  {
+    commonName: "Loggerhead Shrike",
+    scientificName: "Anas rubripes",
+    dateFirstSeen: "2026-12-26",
+    location: "Crandon Park, FL, USA",
+    habitat: ["open field"],
+    notes: "Uncommon, but can be seen at Huntley & Meadowlark, especially in the fall",
+    photos: [{ file: "blackDuck.JPG", caption: "In Holly Tree, backyard" }],
+    videoUrl: ""
+  },
+  {
+    commonName: "Burrowing Owl",
+    scientificName: "Anas rubripes",
+    dateFirstSeen: "2026-12-26",
+    location: "Brian Piccolo Park, FL, USA",
+    habitat: ["open field"],
+    notes: "Uncommon, but can be seen at Huntley & Meadowlark, especially in the fall",
+    photos: [{ file: "blackDuck.JPG", caption: "In Holly Tree, backyard" }],
+    videoUrl: ""
+  },
+  {
+    commonName: "Monk Parakeet",
+    scientificName: "Anas rubripes",
+    dateFirstSeen: "2026-12-26",
+    location: "Brian Piccolo Park, FL, USA",
+    habitat: ["urban"],
+    notes: "Uncommon, but can be seen at Huntley & Meadowlark, especially in the fall",
+    photos: [{ file: "blackDuck.JPG", caption: "In Holly Tree, backyard" }],
+    videoUrl: ""
+  },
+  {
     commonName: "American Black Duck",
     scientificName: "Anas rubripes",
     dateFirstSeen: "2020-11-22",
