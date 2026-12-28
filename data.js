@@ -19,7 +19,7 @@
 const BIRDS = [
   {
     commonName: "Wood Stork",
-    scientificName: "Anas rubripes",
+    scientificName: "Mycteria americana",
     dateFirstSeen: "2026-12-24",
     location: "Wakodahatchee Wetlands, FL, USA",
     habitat: ["marsh"],
@@ -29,7 +29,7 @@ const BIRDS = [
   },
   {
     commonName: "Common Gallinule",
-    scientificName: "Anas rubripes",
+    scientificName: "Gallinula galeata",
     dateFirstSeen: "2026-12-24",
     location: "Wakodahatchee Wetlands, FL, USA",
     habitat: ["marsh"],
@@ -39,7 +39,7 @@ const BIRDS = [
   },
   {
     commonName: "Gray-headed Swamphen",
-    scientificName: "Anas rubripes",
+    scientificName: "Porphyrio poliocephalus",
     dateFirstSeen: "2026-12-24",
     location: "Wakodahatchee Wetlands, FL, USA",
     habitat: ["marsh"],
@@ -49,7 +49,7 @@ const BIRDS = [
   },
   {
     commonName: "Glossy Ibis",
-    scientificName: "Anas rubripes",
+    scientificName: "Plegadis falcinellus",
     dateFirstSeen: "2026-12-24",
     location: "Wakodahatchee Wetlands, FL, USA",
     habitat: ["marsh"],
@@ -58,8 +58,8 @@ const BIRDS = [
     videoUrl: ""
   },
   {
-    commonName: "Black-bellied Whistling Duck",
-    scientificName: "Anas rubripes",
+    commonName: "Black-bellied Whistling-Duck",
+    scientificName: "Dendrocygna autumnalis",
     dateFirstSeen: "2026-12-24",
     location: "Wakodahatchee Wetlands, FL, USA",
     habitat: ["marsh"],
@@ -69,7 +69,7 @@ const BIRDS = [
   },
   {
     commonName: "White-winged Dove",
-    scientificName: "Anas rubripes",
+    scientificName: "Zenaida asiatica",
     dateFirstSeen: "2026-12-24",
     location: "Wakodahatchee Wetlands, FL, USA",
     habitat: ["Open field", "Urban"],
@@ -79,7 +79,7 @@ const BIRDS = [
   },
   {
     commonName: "Mottled Duck",
-    scientificName: "Anas rubripes",
+    scientificName: "Anas fulvigula",
     dateFirstSeen: "2026-12-24",
     location: "S US Hwy 441 near Loxahatchee, FL, USA",
     habitat: ["marsh", "river"],
