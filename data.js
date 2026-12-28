@@ -1705,8 +1705,8 @@ const BIRDS = [
     videoUrl: ""
   },
   {
-    commonName: "Willet",
-    scientificName: "Tringa semipalmata",
+    commonName: "Prairie Willet",
+    scientificName: "Tringa inornata",
     dateFirstSeen: "2022-04-11",
     location: "Fort De Soto Park, FL, USA",
     habitat: ["beach"],
@@ -2795,7 +2795,7 @@ const BIRDS = [
     videoUrl: "https://www.youtube.com/embed/tUHagSJ6cTo"
   },
   {
-    commonName: "Marsh Wren",
+    commonName: "Eastern Marsh Wren",
     scientificName: "Cistothorus palustris",
     dateFirstSeen: "2024-07-28",
     location: "Newbury Salt Marsh, MA, USA",
