@@ -89,7 +89,7 @@ const BIRDS = [
   },
   {
     commonName: "Egyptian Goose",
-    scientificName: "Anas rubripes",
+    scientificName: "Alopochen aegyptiaca",
     dateFirstSeen: "2026-12-25",
     location: "Tropical Park, FL, USA",
     habitat: ["lake", "urban"],
@@ -99,7 +99,7 @@ const BIRDS = [
   },
   {
     commonName: "Muscovy Duck",
-    scientificName: "Anas rubripes",
+    scientificName: "Cairina moschata",
     dateFirstSeen: "2026-12-25",
     location: "Tropical Park, FL, USA",
     habitat: ["lake", "urban"],
@@ -109,7 +109,7 @@ const BIRDS = [
   },
   {
     commonName: "Eurasian-collared Dove",
-    scientificName: "Anas rubripes",
+    scientificName: "Streptopelia decaocto",
     dateFirstSeen: "2026-12-25",
     location: "Tropical Park, FL, USA",
     habitat: ["urban"],
@@ -119,7 +119,7 @@ const BIRDS = [
   },
   {
     commonName: "White-crowned Pigeon",
-    scientificName: "Anas rubripes",
+    scientificName: "Patagioenas leucocephala",
     dateFirstSeen: "2026-12-25",
     location: "Dolphin Mall, FL, USA",
     habitat: ["Open woods", "urban"],
@@ -129,7 +129,7 @@ const BIRDS = [
   },
   {
     commonName: "Red Junglefowl",
-    scientificName: "Anas rubripes",
+    scientificName: "Gallus gallus",
     dateFirstSeen: "2026-12-25",
     location: "Dolphin Mall, FL, USA",
     habitat: ["urban"],
@@ -139,7 +139,7 @@ const BIRDS = [
   },
   {
     commonName: "Indian Peafowl",
-    scientificName: "Anas rubripes",
+    scientificName: "Pavo cristatus",
     dateFirstSeen: "2026-12-26",
     location: "Crandon Park, FL, USA",
     habitat: ["urban"],
@@ -149,7 +149,7 @@ const BIRDS = [
   },
   {
     commonName: "Lesser Black-backed Gull",
-    scientificName: "Anas rubripes",
+    scientificName: "Larus fuscus",
     dateFirstSeen: "2026-12-26",
     location: "Crandon Park, FL, USA",
     habitat: ["beach", "coast"],
@@ -159,7 +159,7 @@ const BIRDS = [
   },
   {
     commonName: "Bonaparte's Gull",
-    scientificName: "Anas rubripes",
+    scientificName: "Chroicocephalus philadelphia",
     dateFirstSeen: "2026-12-26",
     location: "Crandon Park, FL, USA",
     habitat: ["beach", "coast", "river"],
@@ -169,7 +169,7 @@ const BIRDS = [
   },
   {
     commonName: "Loggerhead Shrike",
-    scientificName: "Anas rubripes",
+    scientificName: "Lanius ludovicianus",
     dateFirstSeen: "2026-12-26",
     location: "Crandon Park, FL, USA",
     habitat: ["open field"],
@@ -179,7 +179,7 @@ const BIRDS = [
   },
   {
     commonName: "Burrowing Owl",
-    scientificName: "Anas rubripes",
+    scientificName: "Athene cunicularia",
     dateFirstSeen: "2026-12-26",
     location: "Brian Piccolo Park, FL, USA",
     habitat: ["open field"],
@@ -189,7 +189,7 @@ const BIRDS = [
   },
   {
     commonName: "Monk Parakeet",
-    scientificName: "Anas rubripes",
+    scientificName: "Myiopsitta monachus",
     dateFirstSeen: "2026-12-26",
     location: "Brian Piccolo Park, FL, USA",
     habitat: ["urban"],
@@ -199,7 +199,7 @@ const BIRDS = [
   },
   {
     commonName: "Blackburnian Warbler",
-    scientificName: "Anas rubripes",
+    scientificName: "Setophaga fusca",
     dateFirstSeen: "2026-09-05",
     location: "Mason District Park, VA, USA",
     habitat: ["forest"],
