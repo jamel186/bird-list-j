@@ -230,13 +230,6 @@ const LOCATIONS = [
     iconicSpecies: ["Common Loon"]
   },
   {
-    name: "National Colonial Farm",
-    region: "Accokeek, MD, USA",
-    photos: [{ file:"", caption:"" }],
-    description: "Where it all started.",
-    iconicSpecies: ["Eastern Meadowlark", "Brown-headed Cowbird"]
-  },
-  {
     name: "Shohei Bridge",
     region: "Tokyo, Japan",
     photos: [{ file:"", caption:"" }],
@@ -263,13 +256,6 @@ const LOCATIONS = [
     photos: [{ file:"", caption:"" }],
     description: "Where it all started.",
     iconicSpecies: ["Piping Plover"]
-  },
-  {
-    name: "Newbury Salt Marsh",
-    region: "Newbury, MA, USA",
-    photos: [{ file:"", caption:"" }],
-    description: "Where it all started.",
-    iconicSpecies: ["Marsh Wren"]
   },
   {
     name: "Mckee Beshers Hughes Hollow",
