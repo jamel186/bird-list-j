@@ -88,6 +88,56 @@ const BIRDS = [
     videoUrl: ""
   },
   {
+    commonName: "Egyptian Goose",
+    scientificName: "Anas rubripes",
+    dateFirstSeen: "2026-12-25",
+    location: "Tropical Park, FL, USA",
+    habitat: ["lake", "urban"],
+    notes: "Uncommon, but can be seen at Huntley & Meadowlark, especially in the fall",
+    photos: [{ file: "blackDuck.JPG", caption: "In Holly Tree, backyard" }],
+    videoUrl: ""
+  },
+  {
+    commonName: "Muscovy Duck",
+    scientificName: "Anas rubripes",
+    dateFirstSeen: "2026-12-25",
+    location: "Tropical Park, FL, USA",
+    habitat: ["lake", "urban"],
+    notes: "Uncommon, but can be seen at Huntley & Meadowlark, especially in the fall",
+    photos: [{ file: "blackDuck.JPG", caption: "In Holly Tree, backyard" }],
+    videoUrl: ""
+  },
+  {
+    commonName: "Eurasian-collared Dove",
+    scientificName: "Anas rubripes",
+    dateFirstSeen: "2026-12-25",
+    location: "Tropical Park, FL, USA",
+    habitat: ["urban"],
+    notes: "Uncommon, but can be seen at Huntley & Meadowlark, especially in the fall",
+    photos: [{ file: "blackDuck.JPG", caption: "In Holly Tree, backyard" }],
+    videoUrl: ""
+  },
+  {
+    commonName: "White-crowned Pigeon",
+    scientificName: "Anas rubripes",
+    dateFirstSeen: "2026-12-25",
+    location: "Dolphin Mall, FL, USA",
+    habitat: ["Open woods", "urban"],
+    notes: "Uncommon, but can be seen at Huntley & Meadowlark, especially in the fall",
+    photos: [{ file: "blackDuck.JPG", caption: "In Holly Tree, backyard" }],
+    videoUrl: ""
+  },
+  {
+    commonName: "Red Junglefowl",
+    scientificName: "Anas rubripes",
+    dateFirstSeen: "2026-12-25",
+    location: "Dolphin Mall, FL, USA",
+    habitat: ["urban"],
+    notes: "Uncommon, but can be seen at Huntley & Meadowlark, especially in the fall",
+    photos: [{ file: "blackDuck.JPG", caption: "In Holly Tree, backyard" }],
+    videoUrl: ""
+  },
+  {
     commonName: "American Black Duck",
     scientificName: "Anas rubripes",
     dateFirstSeen: "2020-11-22",
