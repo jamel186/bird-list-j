@@ -198,6 +198,16 @@ const BIRDS = [
     videoUrl: ""
   },
   {
+    commonName: "Blackburnian Warbler",
+    scientificName: "Anas rubripes",
+    dateFirstSeen: "2026-09-05",
+    location: "Mason District Park, VA, USA",
+    habitat: ["forest"],
+    notes: "Uncommon, but can be seen at Huntley & Meadowlark, especially in the fall",
+    photos: [{ file: "blackDuck.JPG", caption: "In Holly Tree, backyard" }],
+    videoUrl: ""
+  },
+  {
     commonName: "American Black Duck",
     scientificName: "Anas rubripes",
     dateFirstSeen: "2020-11-22",
